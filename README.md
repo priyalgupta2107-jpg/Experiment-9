@@ -57,13 +57,5 @@ np.sum(): Calculates the sum of array elements.
 np.max(): Finds the maximum value in the array.  
 np.min(): Finds the minimum value in the array.  
 
-## Applications of Numpy Library In EDA:
-a)Statistical Analysis of Data:
-NumPy provides functions like np.mean(), np.median(), np.std(), and np.sum() to calculate statistical measures of datasets.
-These functions help understand the central tendency and variability of the data during exploratory data analysis.
-
-b)Handling and Cleaning Data:
-NumPy functions such as np.isnan() and np.where() help identify missing values and filter or replace incorrect data.
-
 ## Conclusion:
 This experiment provides a foundational understanding of how to use NumPy for basic array manipulation and statistical computations, which are essential first steps in any data analysis workflow.
